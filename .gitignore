@@ -1,0 +1,31 @@
+# Swift Package Manager, Xcode and macOS
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+._*
+
+# Local builds, symbols and snapshots
+/build/
+/dist/
+/Backups/
+*.dSYM/
+*.dmg
+*.app/
+*.saver/
+*.xcarchive/
+*.log
+__pycache__/
+
+# Local tools and private signing material
+.serena/
+.env
+.env.*
+*.p12
+*.p8
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
